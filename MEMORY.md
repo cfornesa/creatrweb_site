@@ -93,3 +93,7 @@
 2026-07-06 · DECISION · Adjusted pd-container padding to 40px (mobile and desktop) to create consistent 40px gap between UTC time in toolbar and breadcrumb links, matching home page spacing
 2026-07-06 · DECISION · Removed old project routes (indieweb-platform, creatrweb-rag, terminal-ui) from server.js pageRoutes, retaining only new project routes
 2026-07-06 · DECISION · Updated readme.html and README.md to reference 8 pages total, removed old project references, added Mistral Vibe and Opencode Go as primary open-source AI tools
+
+2026-12-28
+Phase 1 build 1
+Aligned studio footers and project cards, unlinked separate brands, and corrected the GitHub link.
