@@ -1,0 +1,28 @@
+# Creatrweb
+
+> Creatrweb is the studio of Christopher Fornesa. It builds interactive AI sites, data dashboards, and AI chatbots for small businesses and creators. Christopher Fornesa is an AI, data, and analytics professional in Sugar Land, Texas.
+
+## Services
+
+- [Interactive AI site sprint — $1,800](https://creatrweb.com/services)
+- [Data dashboard build — $2,900](https://creatrweb.com/services)
+- [RAG chatbot for a small site — $2,200](https://creatrweb.com/services)
+
+## Projects
+
+- [AugmentrART](https://augmentrart.com)
+- [Justice Data Viz](https://justicedataviz.com)
+- [My Own Making](https://myownmaking.com)
+- [Slop Resurrector](https://github.com/cfornesa/slop-resurrector)
+- [Draftline](https://draftline.cfornesa.com)
+- [Augment Humankind](https://augmenthumankind.com)
+- [Open Creatrweb](https://creatrweb.com/open-creatrweb)
+- [Creatrweb Platform](https://platform.creatrweb.com)
+- [Creatrweb](https://creatrweb.com/creatrweb)
+
+## About and contact
+
+- [Christopher Fornesa](https://creatrweb.com/chris-fornesa)
+- [Portfolio](https://cfornesa.com)
+- [YouTube](https://www.youtube.com/@creatrweb)
+- [Email](mailto:hello@creatrweb.com)

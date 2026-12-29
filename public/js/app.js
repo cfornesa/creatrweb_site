@@ -8,17 +8,17 @@
   var pathname = document.body.dataset.pathname || "/";
 
   var titles = {
-    "/": "Home",
-    "/projects": "Projects",
-    "/services": "Services",
-    "/readme": "Readme",
+    "/": "Creatrweb — Interactive AI sites, data dashboards, and AI chatbots",
+    "/projects": "Projects — Creatrweb",
+    "/services": "Services — Creatrweb",
+    "/chris-fornesa": "Christopher Fornesa — Creatrweb",
+    "/readme": "Readme — Creatrweb",
     "/creatrweb": "Creatrweb",
-    "/augment-humankind": "Augment Humankind",
-    "/open-creatrweb": "Open Creatrweb",
-    "/chris-fornesa": "Chris Fornesa",
-    "/indieweb-platform": "IndieWeb Platform",
-    "/creatrweb-rag": "Creatrweb RAG",
-    "/terminal-ui": "Terminal UI",
+    "/open-creatrweb": "Open Creatrweb — Creatrweb",
+    "/augment-humankind": "Augment Humankind — Creatrweb",
+    "/indieweb-platform": "IndieWeb Platform — Creatrweb",
+    "/creatrweb-rag": "Creatrweb RAG — Creatrweb",
+    "/terminal-ui": "Terminal UI — Creatrweb",
   };
 
   var backUrls = {
