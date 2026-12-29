@@ -99,3 +99,6 @@ Phase 1 build 1
 Aligned studio footers and project cards, unlinked separate brands, and corrected the GitHub link.
 
 2026-12-28 · STACK · Never update @mistralai/mistralai to 2.2.2–2.2.4 (malware, GHSA-3q49-cfcf-g5fm); fix its ws and zod dependencies by name.
+2026-12-28 · STACK · Chatbot indexing and testing need MISTRAL_API_KEY and AGENT_ID in the main checkout .env, plus Poppler's pdftotext.
+2026-12-28 · DECISION · Added eleven chatbot corpus documents (STUDIO, BACKGROUND, OFFERS, eight PROJECT-*) and re-indexed from 326 to 337 chunks; the five-question test passed 1 of 5 (Q2 passed; Q1, Q3, Q4 and Q5 failed on claims not in the new documents).
+2026-12-28 · DECISION · The chat route's system instruction (src/routes/chat.ts) now limits answers to retrieved context (no general knowledge, only the subject asked, nothing added, else say so and give hello@creatrweb.com); the Mistral agent's stored instructions are empty, so no agent-side change is proposed; re-test passed 5 of 5 (Q1 PASS, Q2 PASS, Q3 PASS, Q4 PASS, Q5 PASS).
