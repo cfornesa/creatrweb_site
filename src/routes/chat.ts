@@ -156,7 +156,7 @@ export const chatHandler: RequestHandler = async (req, res) => {
         messages: [
           {
             role: "system",
-            content: `You are a terminal-based AI for Creatrweb. Use the following context if relevant to answer the user's question. If the context is not relevant, rely on your general knowledge but maintain the persona.\n\nCONTEXT:\n${context}`,
+            content: `You are a terminal-based AI for Creatrweb. Answer the user's question under these rules:\n- Answer only from the context provided below. Use no general knowledge and no facts from outside it.\n- Answer about the exact subject named in the question. Do not describe a different project or product that the context also mentions.\n- Do not add steps, processes, people, or claims that the context does not state.\n- If the context does not answer the question, say that you do not have that information, and give the contact address hello@creatrweb.com.\n\nCONTEXT:\n${context}`,
           },
           { role: "user", content: message ?? "" },
         ],
