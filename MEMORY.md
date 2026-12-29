@@ -101,3 +101,5 @@ Aligned studio footers and project cards, unlinked separate brands, and correcte
 2026-12-28 · STACK · Never update @mistralai/mistralai to 2.2.2–2.2.4 (malware, GHSA-3q49-cfcf-g5fm); fix its ws and zod dependencies by name.
 
 2026-12-28 · DECISION · Added the Services page on feat/services-page with the interactive AI site sprint at $1,800, data dashboard build at $2,900, and RAG chatbot for a small site at $2,200.
+
+2026-12-28 · DECISION · Use Projects, Services, Readme, Terminal consistently across all pages.
