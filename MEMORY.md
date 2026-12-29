@@ -109,3 +109,4 @@ Aligned studio footers and project cards, unlinked separate brands, and correcte
 2026-12-28 · DECISION · Live image verification uses dimensions and pixel comparison, because the CDN re-encodes served images; byte-for-byte hashes apply to pages and text files. This closes the Phase 1 build 1 logo check.
 
 2026-12-29 · DECISION · The entity, SEO, and AEO pass uses the studio and person sentences as the entity text of record: “Creatrweb is the studio of Christopher Fornesa. It builds interactive AI sites, data dashboards, and AI chatbots for small businesses and creators.” “Christopher Fornesa is an AI, data, and analytics professional in Sugar Land, Texas.”
+2026-12-29 · DECISION · The Creatrweb LinkedIn company address was verified in the owner’s signed-in browser and added to the Organization sameAs arrays.
