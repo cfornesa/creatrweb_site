@@ -106,3 +106,4 @@ Aligned studio footers and project cards, unlinked separate brands, and correcte
 2026-12-28 · DECISION · Added the Services page on feat/services-page with the interactive AI site sprint at $1,800, data dashboard build at $2,900, and RAG chatbot for a small site at $2,200.
 
 2026-12-28 · DECISION · Use Projects, Services, Readme, Terminal consistently across all pages.
+2026-12-28 · DECISION · Live image verification uses dimensions and pixel comparison, because the CDN re-encodes served images; byte-for-byte hashes apply to pages and text files. This closes the Phase 1 build 1 logo check.
