@@ -19,7 +19,6 @@ const pageRoutes: Record<string, string> = {
   "/readme": "readme",
   "/creatrweb": "creatrweb",
   "/augment-humankind": "augment-humankind",
-  "/fornesus-art": "fornesus-art",
   "/open-creatrweb": "open-creatrweb",
   "/chris-fornesa": "chris-fornesa",
   "/indieweb-platform": "indieweb-platform",
