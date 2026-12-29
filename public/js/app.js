@@ -10,6 +10,7 @@
   var titles = {
     "/": "Home",
     "/projects": "Projects",
+    "/services": "Services",
     "/readme": "Readme",
     "/creatrweb": "Creatrweb",
     "/augment-humankind": "Augment Humankind",
@@ -24,6 +25,7 @@
   var backUrls = {
     "/": "https://augmenthumankind.com",
     "/projects": "/",
+    "/services": "/",
     "/readme": "/",
     "/creatrweb": "/projects",
     "/augment-humankind": "/projects",

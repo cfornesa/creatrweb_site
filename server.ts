@@ -15,6 +15,7 @@ app.use(express.json());
 const pageRoutes: Record<string, string> = {
   "/": "index",
   "/projects": "projects",
+  "/services": "services",
   "/readme": "readme",
   "/creatrweb": "creatrweb",
   "/augment-humankind": "augment-humankind",

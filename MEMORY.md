@@ -102,3 +102,7 @@ Aligned studio footers and project cards, unlinked separate brands, and correcte
 2026-12-28 · STACK · Chatbot indexing and testing need MISTRAL_API_KEY and AGENT_ID in the main checkout .env, plus Poppler's pdftotext.
 2026-12-28 · DECISION · Added eleven chatbot corpus documents (STUDIO, BACKGROUND, OFFERS, eight PROJECT-*) and re-indexed from 326 to 337 chunks; the five-question test passed 1 of 5 (Q2 passed; Q1, Q3, Q4 and Q5 failed on claims not in the new documents).
 2026-12-28 · DECISION · The chat route's system instruction (src/routes/chat.ts) now limits answers to retrieved context (no general knowledge, only the subject asked, nothing added, else say so and give hello@creatrweb.com); the Mistral agent's stored instructions are empty, so no agent-side change is proposed; re-test passed 5 of 5 (Q1 PASS, Q2 PASS, Q3 PASS, Q4 PASS, Q5 PASS).
+
+2026-12-28 · DECISION · Added the Services page on feat/services-page with the interactive AI site sprint at $1,800, data dashboard build at $2,900, and RAG chatbot for a small site at $2,200.
+
+2026-12-28 · DECISION · Use Projects, Services, Readme, Terminal consistently across all pages.
