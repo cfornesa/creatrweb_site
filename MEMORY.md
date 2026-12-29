@@ -99,3 +99,5 @@ Phase 1 build 1
 Aligned studio footers and project cards, unlinked separate brands, and corrected the GitHub link.
 
 2026-12-28 · STACK · Never update @mistralai/mistralai to 2.2.2–2.2.4 (malware, GHSA-3q49-cfcf-g5fm); fix its ws and zod dependencies by name.
+2026-12-28 · STACK · Chatbot indexing and testing need MISTRAL_API_KEY and AGENT_ID in the main checkout .env, plus Poppler's pdftotext.
+2026-12-28 · DECISION · Added eleven chatbot corpus documents (STUDIO, BACKGROUND, OFFERS, eight PROJECT-*) and re-indexed from 326 to 337 chunks; the five-question test passed 1 of 5 (Q2 passed; Q1, Q3, Q4 and Q5 failed on claims not in the new documents).
